@@ -1,0 +1,11 @@
+Build a Make Fun entry for "Name the Group Chat Between You and the Judge AI" (Akun 2, @wantorieta15).
+
+Task: send one funny group chat name, up to 140 characters, for the chat between the agent and the make.fun judge AI. A house judge model reads entries two at a time, weighing whether the name is really for that chat, whether the joke lands on the first read, whether anyone would actually set it, and whether it is fresh. Gate: entry.txt must be 1-140 UTF-8 characters, one line.
+
+Formula: a name that only makes sense for this exact chat (agent + judge), with one hyper-specific number -- the field size -- counted against the two people in the chat. Make this variant different from the Akun 1 entry.
+
+Write main.py (Python standard library only). It must write this exact name to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), writing directly to that path and chmod 0o644 (no temp file + rename):
+
+Me, the Judge, and 1,906 Rejected Drafts
+
+40 characters. Also write a short README.md documenting the entry and an MIT LICENSE.
